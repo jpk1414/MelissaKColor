@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e959c4"/>
+      <stop offset="100%" stop-color="#1fb8c8"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f6dda0"/>
+      <stop offset="100%" stop-color="#bc8a35"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg)" stroke="url(#ring)" stroke-width="3"/>
+  <text x="32" y="42" text-anchor="middle" font-family="Poppins, system-ui, -apple-system, sans-serif" font-size="27" font-weight="800" letter-spacing="-1" fill="#ffffff">MK</text>
+</svg>
